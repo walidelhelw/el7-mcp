@@ -3,6 +3,8 @@
 <p align="center"><img src="assets/icon.svg" width="72" height="72" alt="EL7.AI"></p>
 
 # خادم EL7.AI لبروتوكول MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-walidelhelw-el7-mcp-4378894b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-walidelhelw-el7-mcp-4378894b)
+
 
 استخبارات وأبحاث الأسواق المالية لمساعدك الذكي.
 
